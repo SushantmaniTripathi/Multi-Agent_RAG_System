@@ -1,5 +1,4 @@
-# Enterprise Multi Agent System
-
+# Multi-Agent Community RAG System
 <div align="center">
 
 ### Tech Stack
