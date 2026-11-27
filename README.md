@@ -38,6 +38,8 @@ A **RAG-powered Telegram assistant ecosystem** for communities and enterprise gr
 | **Architecture** | Telegram → Guards → Intent Classification → RAG Retrieval → LLM Generation → Quality Validation → Bot Response |
 
 ---
+## Live Demo
+<img width="1115" height="628" alt="image" src="https://github.com/user-attachments/assets/a775f31d-bec1-408b-8b8d-5509ac9b2fb5" />
 
 
 ## System Flow
